@@ -23,10 +23,12 @@ Webbasierter Echtzeit-Multiplayer im Stil von Bomberman mit Runden- und Karten-D
 
 <table>
   <tr>
-    <td><img src="images/kaboom-title.png" alt="Kaboom Startbildschirm" width="420" /></td>
-    <td><img src="images/kaboom-gameplay.png" alt="Kaboom Gameplay" width="420" /></td>
+    <td><img src="images/kaboom-gameplay.png" alt="Kaboom-Arena mit Hindernissen und Rundenanzeige" width="420" /></td>
+    <td><img src="images/kaboom-card-draft.png" alt="Kaboom-Auswahl aus drei Upgrade-Karten nach der Runde" width="420" /></td>
   </tr>
 </table>
+
+*Arena und Kartenauswahl aus einem lokalen Match mit fiktiven Spielernamen.*
 
 ---
 
@@ -66,23 +68,34 @@ Eigene Full-Stack-Webanwendung (Microblogging / Nutzer-Feeds) sowie begleitende 
 ### 4. Daylude – Event-Manager für iOS & macOS
 **Produktseite:** [amelogius.me/apps/daylude](https://amelogius.me/apps/daylude) · **Plattform:** iOS, iPadOS, macOS
 
-Lokale Event- und Countdown-App mit Kalender-Ansicht, Widgets und optionaler iCloud-Synchronisation ohne Tracking.
+Daylude zählt Tage bis zu einem Ereignis oder die Zeit seit einem vergangenen Datum. Dazu kommen eine Kalenderansicht, Widgets und optionale iCloud-Synchronisation.
 
 <table>
   <tr>
-    <td><img src="images/daylude-mac.webp" alt="Daylude macOS" width="520" /></td>
-    <td><img src="images/daylude-ios.png" alt="Daylude iOS" width="220" /></td>
+    <td><img src="images/daylude-ios.png" alt="Daylude mit fiktiven Countdowns und verschiedenen Fortschrittsanzeigen" width="270" /></td>
+    <td><img src="images/daylude-new-event.png" alt="Daylude-Menü zum Anlegen oder Importieren eines Ereignisses" width="270" /></td>
   </tr>
 </table>
+
+*Vorschau aus dem Entwicklungsstand mit Beispieldaten. Das neue Menü bündelt Countdown, Zeit seit einem Ereignis sowie Importe aus Kalender, Erinnerungen und Geburtstagen.*
 
 ---
 
 ### 5. MacStat – Systemmonitor für macOS
 **Plattform:** macOS (Menüleiste)
 
-Schlanker Systemmonitor für Apple Silicon mit Live-Übersicht zu CPU-, GPU-, Speicher-, Akku- und Leistungswerten direkt in der Menüleiste.
+Nativer Menüleisten-Monitor für Apple Silicon mit CPU-, GPU-, Speicher-, Akku- und Leistungswerten. Verlaufsdiagramme zeigen Änderungen über Zeit. Die direkt vertriebene Version ergänzt Hardware-Diagnose, Sensorübersicht und Lüftersteuerung für unterstützte Modelle.
 
-<img src="images/macstat-overview.png" alt="MacStat Menüleisten-Übersicht" width="300" />
+<table>
+  <tr>
+    <td><img src="images/macstat-overview.png" alt="MacStat-Übersicht mit Live-Messwerten für Auslastung, Speicher, Akku und Leistung" width="270" /></td>
+    <td><img src="images/macstat-diagnostics.png" alt="MacStat-Diagnose mit Sensor-, Akku- und Speicherprüfungen" width="270" /></td>
+  </tr>
+</table>
+
+<img src="images/macstat-history.png" alt="MacStat-Verlauf für CPU- und GPU-Auslastung sowie CPU-Temperatur" width="680" />
+
+*Alle Messwerte und Diagnoseergebnisse sind Beispieldaten.*
 
 ---
 
