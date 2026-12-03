@@ -40,9 +40,9 @@ Das Abschlussprojekt leitet aus einer Stadtkarte die Route zwischen Start und Zi
 - **Szenen** · Ampelfarben per HSV-Maske erkennen, Haltelinien mit Canny und Hough finden und Schilder über SIFT-Merkmale zuordnen. Die zeitliche Auswertung von Bildfolgen erfasst Fahrzeuge im geplanten Fahrkorridor.
 - **Entscheidung** · Routenmanöver, Ampelzustand, Vorfahrt und erkannte Fahrzeuge zu einer Fahranweisung pro Bild zusammenführen. Annotierte Debug-Bilder machen die Entscheidung nachvollziehbar.
 
-<img src="images/dbv-route-demo.png" alt="Automatisch erkannte Route mit Start, Ziel und drei nummerierten Kreuzungen auf einer synthetischen Testkarte" width="680" />
+<img src="images/dbv-route.png" alt="Automatisch erkannte Route mit Start, Ziel und fünf nummerierten Kreuzungen auf der Aufgabenkarte" width="680" />
 
-*Synthetische Testkarte mit berechneter Route. Die drei Manöver sind geradeaus, links und links.*
+*Berechnete Route auf der bereitgestellten Aufgabenkarte. Die Legende zeigt die fünf Manöver und das aus der Fahrbahnbreite abgeleitete Tempo.*
 
 Die begleitenden Übungen umfassen Kontrastkorrektur per Histogrammausgleich, Histogrammspreizung und Gamma-Korrektur sowie Ampelzustandserkennung über Referenzbilddifferenz und Histogrammschwellen.
 
