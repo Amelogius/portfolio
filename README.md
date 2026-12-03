@@ -19,7 +19,7 @@ Webbasierter Echtzeit-Multiplayer im Stil von Bomberman mit Runden- und Karten-D
 **Mein Schwerpunkt & Beitrag im Team:**
 - Spielregeln, Kollisionsberechnung, Runden-/Matchverwaltung sowie 15 datengetriebene Upgrade-Fähigkeiten
 - Client-Side Prediction & Server-Abgleich im Frontend
-- **Testautomatisierung & CI/CD:** Aufbau der Test-Suite (55 Vitest Unit-Tests, 42 Playwright E2E-Tests) und automatisierte Workflows mit GitHub Actions
+- **Testautomatisierung & CI/CD:** Aufbau der Test-Suite (59 Vitest-Tests, 42 Playwright-E2E-Tests) und automatisierte Workflows mit GitHub Actions
 
 <table>
   <tr>
@@ -59,9 +59,13 @@ Die begleitenden Übungen umfassen Kontrastkorrektur per Histogrammausgleich, Hi
 ### 3. amelogius.me – Chirp & Web-Präsenz
 **Live:** [https://amelogius.me](https://amelogius.me) · **Stack:** TypeScript, React, Next.js
 
-Eigene Full-Stack-Webanwendung (Microblogging / Nutzer-Feeds) sowie begleitende Webseiten für eigene App-Projekte.
+Chirp verbindet einen Microblog mit einem Rezeptbereich. Der Feed zeigt öffentliche Beiträge oder Beiträge von gefolgten Konten. Im **Küchentisch** teilen Mitglieder Rezepte mit Zutaten, Zubereitungsschritten und Tipps. Die Website enthält auch Dayludes Produkt- und Supportseiten.
 
-<img src="images/amelogius-me.png" alt="amelogius.me – Chirp" width="680" />
+<img src="images/chirp-feed.webp" alt="Chirp-Feed mit fiktiven Beiträgen, Suchfeld und Trendthemen" width="680" />
+
+<img src="images/chirp-recipes.webp" alt="Chirp-Küchentisch mit einem Beispielrezept, Zutatenliste und Zubereitungsschritten" width="680" />
+
+*Lokale Aufnahmen mit fiktiven Konten, Beiträgen und Rezepten.*
 
 ---
 
