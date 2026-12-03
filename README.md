@@ -30,14 +30,23 @@ Webbasierter Echtzeit-Multiplayer im Stil von Bomberman mit Runden- und Karten-D
 
 ---
 
-### 2. Digitale Bildverarbeitung (Modulnote: 1,0)
-**Stack:** Python, OpenCV, NumPy
+### 2. Digitale Bildverarbeitung – Routenplanung und Szenenanalyse (Modulnote: 1,0)
 
-Praktische Umsetzung klassischer Verfahren der digitalen Bildverarbeitung:
-- **Kontrastkorrektur:** Vergleich von Histogrammausgleich, Histogrammspreizung und Gamma-Korrektur
-- **Automatisierte Ampelzustandserkennung:** Auswertung von Testbildern über Referenzbilddifferenz und Histogramm-Schwellenwerte inkl. strukturiertem JSON-Export
+**Stack** · Python, OpenCV, NumPy
 
-<img src="images/dbv-contrast-comparison.png" alt="Digitale Bildverarbeitung – Kontrastkorrektur Vorher/Nachher" width="680" />
+Das Abschlussprojekt leitet aus einer Stadtkarte die Route zwischen Start und Ziel ab und wertet anschließend 44 Bilder aus fünf Verkehrsszenen aus. Für jedes Bild exportiert es die Sollgeschwindigkeit und Fahrtrichtung als JSON.
+
+- **Karte** · Straßennetz segmentieren, mit Dijkstra den kürzesten Weg bestimmen und Kreuzungen aus seitlichen Einmündungen ableiten. Die Fahrbahnbreite liefert einen Hinweis auf das Tempolimit.
+- **Szenen** · Ampelfarben per HSV-Maske erkennen, Haltelinien mit Canny und Hough finden und Schilder über SIFT-Merkmale zuordnen. Die zeitliche Auswertung von Bildfolgen erfasst Fahrzeuge im geplanten Fahrkorridor.
+- **Entscheidung** · Routenmanöver, Ampelzustand, Vorfahrt und erkannte Fahrzeuge zu einer Fahranweisung pro Bild zusammenführen. Annotierte Debug-Bilder machen die Entscheidung nachvollziehbar.
+
+<img src="images/dbv-route-demo.png" alt="Automatisch erkannte Route mit Start, Ziel und drei nummerierten Kreuzungen auf einer synthetischen Testkarte" width="680" />
+
+*Synthetische Testkarte mit berechneter Route. Die drei Manöver sind geradeaus, links und links.*
+
+Die begleitenden Übungen umfassen Kontrastkorrektur per Histogrammausgleich, Histogrammspreizung und Gamma-Korrektur sowie Ampelzustandserkennung über Referenzbilddifferenz und Histogrammschwellen.
+
+<img src="images/dbv-contrast-comparison.png" alt="Vergleich der Kontrastkorrektur vor und nach der Verarbeitung" width="680" />
 
 ---
 
